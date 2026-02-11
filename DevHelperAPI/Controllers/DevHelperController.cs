@@ -40,6 +40,9 @@ namespace DevHelperAPI.Controllers
             });
         }
 
+
+
+
         // 2. Unit Test Generator (basic demo)
         [HttpPost("generate-test")]
         public IActionResult GenerateTest([FromBody] TestRequest request)
@@ -115,19 +118,19 @@ public class MyTests
     // Request Models
     public class ErrorRequest
     {
-        public string ErrorMessage { get; set; }
+        public string? ErrorMessage { get; set; }
     }
 
     public class TestRequest
     {
-        public string CodeSnippet { get; set; }
-        public string Language { get; set; }
-        public string TestFramework { get; set; }
+        public string? CodeSnippet { get; set; }
+        public string? Language { get; set; }
+        public string? TestFramework { get; set; }
     }
 
     public class CodeRequest
     {
-        public string CodeSnippet { get; set; }
-        public string Language { get; set; }
+        public string? CodeSnippet { get; set; }
+        public string? Language { get; set; }
     }
 }
